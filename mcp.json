@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "orkosi": {
+      "url": "https://orkosi.com/api/v1/public/mcp"
+    }
+  }
+}
