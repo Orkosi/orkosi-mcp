@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.orkosi/orkosi",
   "title": "Orkosi",
-  "description": "Search, social posts, blog, ads and e-mail for your website, and web apps built and hosted.",
-  "version": "2.0.0",
+  "description": "Build, host and run web apps and sites from your assistant. Also search, social, blog, ads, e-mail.",
+  "version": "2.0.1",
   "websiteUrl": "https://orkosi.com/docs/ai-agents",
   "remotes": [
     {
