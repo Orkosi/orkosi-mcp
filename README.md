@@ -18,7 +18,8 @@ It answers JSON (no server-sent events are required). Add it to your client as i
 | Claude Code                   | `claude mcp add --transport http orkosi https://orkosi.com/api/v1/public/mcp`, then `/mcp`       |
 | ChatGPT                       | **Settings > Apps & Connectors > Create** (developer mode), the address above, OAuth             |
 | Codex                         | `codex mcp add orkosi --url https://orkosi.com/api/v1/public/mcp`, then `codex mcp login orkosi` |
-| Cursor, Windsurf, Cline, Zed  | the `orkosi` entry of `mcp.json` in the client's MCP settings                                    |
+| Cursor, Windsurf, Zed         | the `orkosi` entry of `mcp.json` in the client's MCP settings                                    |
+| Cline                         | the same entry with `"type": "streamableHttp"` beside the `url` (without it Cline tries SSE)     |
 
 Each client opens the Orkosi sign-in in your browser; choose **Approve**. An agent that sets the server up for you finds the same steps in [llms-install.md](llms-install.md). Step by step for every assistant: https://orkosi.com/docs/ai-agents.
 

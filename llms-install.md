@@ -22,7 +22,24 @@ In a client that keeps its servers in a JSON file, add this entry under `mcpServ
 }
 ```
 
-Some clients name the field differently (`serverUrl`, `httpUrl`) or ask for `"type": "streamableHttp"` beside it: use the form your client documents for a remote server. Do not wrap the address in a local command.
+Some clients name the field differently (`serverUrl`, `httpUrl`): use the form your client documents for a remote server. Do not wrap the address in a local command.
+
+### In Cline
+
+Cline needs the transport named. In `cline_mcp_settings.json` the entry is:
+
+```json
+{
+  "mcpServers": {
+    "orkosi": {
+      "url": "https://orkosi.com/api/v1/public/mcp",
+      "type": "streamableHttp"
+    }
+  }
+}
+```
+
+Without `"type": "streamableHttp"` Cline reads an entry that has only a `url` as the older SSE transport and opens it with a GET. This server answers POST only: once signed in, that GET is refused with `405` and no tool is listed.
 
 ## Signing in
 
@@ -38,6 +55,7 @@ Only when the client cannot do OAuth: the person creates an API key in the Orkos
 
 ## When it does not work
 
+- `405` after the sign-in: the client opened the address as an SSE stream. Name the transport as Streamable HTTP (in Cline, the entry above).
 - `401` after the sign-in: the approval was not finished. Start the sign-in again from the client's MCP settings.
 - The client only accepts a local command: it cannot use this server directly. Point the person to https://orkosi.com/docs/ai-agents.
 - Anything else: https://orkosi.com/support.
