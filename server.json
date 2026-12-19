@@ -5,6 +5,7 @@
   "description": "Build, host and run web apps and sites from your assistant. Also search, social, blog, ads, e-mail.",
   "version": "2.0.2",
   "websiteUrl": "https://orkosi.com/docs/ai-agents",
+  "repository": { "url": "https://github.com/Orkosi/orkosi-mcp", "source": "github" },
   "icons": [
     { "src": "https://orkosi.com/logo-blue-on-white-1024.png", "mimeType": "image/png", "sizes": ["1024x1024"] },
     { "src": "https://orkosi.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
