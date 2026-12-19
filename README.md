@@ -21,6 +21,18 @@ It answers JSON (no server-sent events are required). Add it to your client as i
 | Cursor, Windsurf, Zed         | the `orkosi` entry of `mcp.json` in the client's MCP settings                                    |
 | Cline                         | the same entry with `"type": "streamableHttp"` beside the `url` (without it Cline tries SSE)     |
 
+The entry, as `mcp.json` holds it:
+
+```json
+{
+  "mcpServers": {
+    "orkosi": {
+      "url": "https://orkosi.com/api/v1/public/mcp"
+    }
+  }
+}
+```
+
 Each client opens the Orkosi sign-in in your browser; choose **Approve**. An agent that sets the server up for you finds the same steps in [llms-install.md](llms-install.md). Step by step for every assistant: https://orkosi.com/docs/ai-agents.
 
 ## Sign in
