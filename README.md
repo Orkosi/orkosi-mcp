@@ -1,4 +1,4 @@
-# Orkosi for any MCP client
+# Orkosi
 
 [Orkosi](https://orkosi.com) works on a website's search, social posts, blog, ads and e-mail, and builds, deploys and hosts web apps from plain-language tasks. This is its MCP server: one remote address that Claude, ChatGPT, Cursor, Codex, Gemini CLI, Cline, Windsurf and any other MCP client can connect to. Nothing is installed on your machine.
 
