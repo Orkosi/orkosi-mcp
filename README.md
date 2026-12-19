@@ -10,6 +10,16 @@ POST https://orkosi.com/api/v1/public/mcp
 
 It answers JSON (no server-sent events are required). Add it to your client as in `mcp.json`; clients that keep a stdio-only configuration cannot use it directly (put an HTTP-to-stdio bridge in front, or use the [REST API](https://orkosi.com/docs/public-api)).
 
+## What it does
+
+- **Builds and hosts web apps:** one sentence becomes a product and its first build task; follow the task, answer what it asks, read its report, deploy and release.
+- **Search:** audits any website, wherever it is hosted, and reads its keywords and where it ranks.
+- **Social posts:** drafts, schedules and publishes on the connected networks, reads how each post did and answers comments, messages and reviews.
+- **Blog and e-mail:** writes and publishes blog articles, and sends e-mail campaigns to the audience of a product.
+- **Ads:** drafts campaigns, reads what each one earned, pauses an ad and changes a budget.
+- **The numbers:** visitors, revenue by source, credits and costs of the workspace.
+- **Your yes first:** anything that publishes, spends or deletes is proposed, and happens only after the person confirms it.
+
 ## Add it to your client
 
 | Client                        | How                                                                                              |
